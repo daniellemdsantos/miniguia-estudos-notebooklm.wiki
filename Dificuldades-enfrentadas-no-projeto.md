@@ -1,0 +1,1 @@
+O maior desafio do projeto foi realizar uma curadoria precisa do material de estudo, buscando o equilíbrio exato entre densidade teórica e alinhamento com a ementa da disciplina. O processo exigiu filtrar materiais para evitar tanto a superficialidade — que comprometeria o aprofundamento exigido na avaliação — quanto a dispersão em tópicos avançados fora do escopo acadêmico.
